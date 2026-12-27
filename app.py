@@ -11,8 +11,8 @@ from matcher import match_resume_to_jobs
 app=FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
-    #allow_origins=["https://jobmatcherfront.netlify.app"],
+   #allow_origins=["http://localhost:5173"],
+    allow_origins=["grand-chebakia-6a7d66.netlify.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
